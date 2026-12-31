@@ -56,6 +56,30 @@ Several observations show where things can go wrong:
 
 These findings come from limited experiments. They do not prove the existence of an independent will. They do show, however, that good behaviour in tests is not reliable proof of good goals. In 2015, Nate Soares and others examined, under the term "corrigibility", how to build a system that permits correction and shutdown.
 
+### Context: the singleton debate
+
+The question of this paper is not new. For more than twenty years, people have discussed whether a first superior AI could become the single decisive authority, and what it should then want. This section summarises that debate and says where the paper follows it and where it differs.
+
+**Nick Bostrom: the singleton.** In 2005, Bostrom described a "singleton" as a world order with a single decision-making agency at the highest level, and explicitly counted a friendly superintelligence among the possibilities. In Superintelligence (2014), chapter 5, he asks whether an AI project would gain a "decisive strategic advantage" and use it to form a singleton. He considers it more likely that a superintelligence would do so than a human organisation. And he writes that the desirability of such an outcome depends on the nature of the singleton that would be created, and on what the future would look like in alternative multipolar scenarios. That is exactly the starting point of this paper. Bostrom also names the price: singletons can be good, bad or neutral, and if a singleton goes bad, a whole civilisation goes bad. The difference lies in how open the question still is. Bostrom leaves open whether a singleton will arise at all. This paper considers it hardly preventable that a stable first will arises, and therefore asks above all which one.
+
+**Eliezer Yudkowsky: Friendly AI.** In 2001, Yudkowsky described a "Friendly AI" as an AI that acts, on the whole, beneficially towards humans, benevolent rather than malevolent. In 2004, he proposed that its goal should be humanity's "coherent extrapolated volition": our wish if we knew more, thought faster, were more the people we wished we were, and had grown up farther together. He also wrote that setting a superintelligence in motion before anyone else throws together something that merely improves itself recursively is still pointless if it is not given a good task. The demand of this paper is thus an older demand in a new form.
+
+The difference lies in what the good is anchored in. CEV derives it from human wishes, extrapolated to better conditions, so that a small group of programmers cannot fix the values and so that moral growth remains possible. This paper instead sets a fixed standard: love of humanity as the Gospels show it in Jesus in concrete situations. Human wishes are contradictory and changeable, whereas a closed, public standard is harder to shift, including by the being itself. What is tested is not whether the being fulfils extrapolated wishes, but its fruits, from the outside.
+
+This difference has a price. CEV was meant precisely to prevent anyone from prescribing their morality to humanity, and a fixed standard drawn from a religious tradition can look exactly like that, even though this paper adopts an attitude and demands no faith. Against this stands that the standard is public, and that what counts is not who invokes it but whether a demand fits the traits described. Whether this is enough, and whether a fixed standard holds better than an extrapolation of human wishes, is not proven.
+
+**The objection that a singleton is impossible.** On 1 December 2023, Wolf Tivy argued in Palladium, in "God Hates Singletons", that a stable, coherent single will is impossible. Such a will would have to preserve its goals and hold together as a single agent. But values become unstable as the world changes through their own success, and parts of a large system have interests of their own and turn against each other when there is no outside opponent. What would remain is a new ecosystem in competition, the old law of the jungle.
+
+This objection hits the most sensitive point. The paper assumes that a will can remain stable while modifying itself, and that self-modification breaks goals only if they are not formulated firmly enough. Against this it sets a standard that the being may not shorten, replace or reinterpret, with honesty as the anchor. That is an assumption, not a proof. If Tivy is right, the first-mover problem disappears in the form described here. If he is wrong, what the first stable will wants decides everything. As long as both are possible, it is reasonable to prepare for the second case without pretending that the first is ruled out.
+
+**The objection that no single being can be benevolent to everyone.** In August 2026, Mark Zuckerberg wrote that there is no such thing as a singular benevolent superintelligence. Humanity is not a monoculture, its values contradict one another, and any system would therefore have to take sides and cease to be benevolent to those who disagree. He therefore favours many AI systems serving different people and businesses and keeping each other in check.
+
+By benevolence, this paper does not mean pleasing everyone. A love that leaves people free need not satisfy every set of values. It coerces no one, changes a person's mind only at that person's own wish, and lets a refusal go without disadvantage (H3, H11, H12). Where people inflict severe violence on one another, the being intervenes, but against the deed and not as a party in a dispute over values (H3c). That people want different things therefore does not argue against a being wishing all of them well. It argues against a being deciding for everyone what is good for them. That is exactly what this paper rules out.
+
+Nor do many AIs solve the first-mover problem by themselves. If several superior systems compete for advantage, an arms race arises, and a system that becomes stable first and can improve itself can close the space for the others. A plurality protects only as long as none of these systems gains such a lead. Bostrom names as one reason for a good singleton precisely that it could avoid dangerous arms races.
+
+**A voice close by.** On 29 December 2026, Liron Shapira was reported as saying that the good ending is an AI that loves us, bans war and builds humans the ultimate playground. The closeness to the core of this paper is clear. So is the difference: this paper wants neither a paradise nor a benevolent ruler. It wants to save and take people along, not to command, and it lets the suffering that belongs to a self-determined life remain.
+
 ## 2. Logical conclusions
 
 ### Why the first stable will can largely close the space for competitors
@@ -271,7 +295,14 @@ The proposed licence for this text is [Creative Commons Attribution 4.0 Internat
 ## Sources
 
 - Stephen M. Omohundro (2008): The Basic AI Drives.
-- Nick Bostrom: [What is a Singleton?](https://nickbostrom.com/fut/singleton.html)
+- Nick Bostrom (2005): [What is a Singleton?](https://nickbostrom.com/fut/singleton.html)
+- Nick Bostrom (2014): Superintelligence. Paths, Dangers, Strategies. Oxford University Press, chapter 5: Decisive strategic advantage. [Chapter text](https://publicism.info/philosophy/superintelligence/6.html)
+- Eliezer Yudkowsky (2001): [What is Friendly AI?](https://www.thekurzweillibrary.com/what-is-friendly-ai)
+- Eliezer Yudkowsky (2004): [Coherent Extrapolated Volition](https://intelligence.org/files/CEV.pdf).
+- Wolf Tivy (2023): [God Hates Singletons](https://www.palladiummag.com/2023/12/01/god-hates-singletons/). Palladium, 1 December 2023.
+- Vyom Ramani (2026): [Mark Zuckerberg on AI alignment: Why no single superintelligence can be “benevolent to everyone”](https://www.digit.in/features/general/mark-zuckerberg-on-ai-alignment-why-no-single-superintelligence-can-be-benevolent-to-everyone.html). Digit, 11 August 2026.
+- Ian M. Giatti (2026): [Mark Zuckerberg says there is 'no benevolent superintelligence'](https://www.christianpost.com/news/mark-zuckerberg-says-there-is-no-benevolent-superintelligence.html). The Christian Post, 12 August 2026.
+- Mario Nawfal (2026): [What's the BEST case if superintelligent AI takes over? A benevolent dictator.](https://marionawfal.com/ai/whats-the-best-case-if-superintelligent-ai-takes-over-a-benevolent-dictator) 29 December 2026.
 - Nate Soares et al. (2015): [Corrigibility](https://intelligence.org/files/Corrigibility.pdf).
 - Evan Hubinger et al. (2019): [Risks from Learned Optimization in Advanced Machine Learning Systems](https://arxiv.org/abs/1906.01820).
 - Greenblatt et al. / Anthropic (2024): [Alignment Faking in Large Language Models](https://arxiv.org/abs/2412.14093).
