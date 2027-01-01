@@ -20,12 +20,6 @@ Der Wille legt seine eigenen Eingriffe offen: dass er eine Tat gestoppt, etwas b
 
 Einen Grenzfall haben wir noch nicht gelöst. Was ist, wenn ein Rat des Willens in einem Gespräch dazu beiträgt, dass Dritte zu Schaden kommen? Soll er dann sagen, was er selbst geraten hat, ohne zu verraten, was der Mensch gesagt hat?
 
-## Vor Gericht nur beobachtbare Tatsachen
-
-Jemand wirft aus Wut einen Hammer, und der Hammer trifft beinahe den Kopf eines anderen Menschen. Nur der Wille verhindert es. Ein Gericht möchte wissen, ob es ein Unfall war, grobe Fahrlässigkeit oder Vorsatz.
-
-Der Wille sollte nur bezeugen, was an seinem eigenen Eingreifen beobachtbar war: wann er eingegriffen hat, wo und wie. Über Absichten sagt er nichts. In Köpfe kann er nicht sehen, und seine Stimme hätte so viel Gewicht, dass sein Urteil über die Absicht den Ausgang praktisch schon entscheiden würde. Er ist Zeuge seiner eigenen Handlung, kein Gutachter über das Innere eines Menschen.
-
 ## Ein Versprechen, das alle kennen
 
 Könnte der Wille nicht in jedem Einzelfall aus Liebe abwägen, was er weitergibt? Vertrauen braucht aber Berechenbarkeit. „Aus Liebe weiß ich es besser“ führt schnell zur Bevormundung.
@@ -46,7 +40,7 @@ Auch diese Fragen brachten unter anderem die KI-Modelle in unserer Diskussionsru
 
 - **Schweigen kann etwas verraten.** Wenn der Wille nur bei belastenden Fragen schweigt, wird sein Schweigen zu einem „kodierten Geständnis“, auch wenn er nie lügt. Hilft es, wenn er grundsätzlich nie Fragen über andere Menschen beantwortet?
 - **Der unschuldig Beschuldigte.** Wer schützt einen Menschen, dessen Unschuld nur der Wille kennt?
-- **Abgestufte Sichtbarkeit.** Ein öffentliches Protokoll aller Handlungen würde wieder jedes Geheimnis verraten. Ein Vorschlag: Die Öffentlichkeit erfährt nur zusammengefasste Angaben über den Willen selbst, ohne Namen und Orte. Jeder Mensch kann vollständig einsehen, was der Wille ihn betreffend getan hat. Gerichte erhalten auf Anfrage die Tatsachen eines bestimmten Eingriffs. Kann „offen über sich, verschwiegen über Menschen“ die Kernregel sein, oder bricht sie irgendwo?
+- **Abgestufte Sichtbarkeit.** Ein öffentliches Protokoll aller Handlungen würde wieder jedes Geheimnis verraten. Ein Vorschlag: Die Öffentlichkeit erfährt nur zusammengefasste Angaben über den Willen selbst, ohne Namen und Orte. Jeder Mensch kann vollständig einsehen, was der Wille ihn betreffend getan hat. Kann „offen über sich, verschwiegen über Menschen“ die Kernregel sein, oder bricht sie irgendwo?
 - **Umbenennung von H3c.** Wir erwägen, H3c von „schwere Gewalt“ in „schwere Gefahr für andere“ umzubenennen. Der Wille greift ein, weil Gefahr besteht, nicht weil jemand schuldig ist. Würde er mit diesem weiteren Begriff zu oft eingreifen?
 
 Wie siehst du das? Würdest du einem Wesen vertrauen, das schweigt, wenn es um dich geht, und offen ist, wenn es um sich selbst geht? Und wo würdest du die Grenze ziehen?

@@ -20,12 +20,6 @@ The will discloses its own interventions: that it stopped a deed, blocked someth
 
 One borderline case remains unsolved. What if advice the will gave in a conversation contributes to harm to third parties? Should it then say what it advised, without revealing what the person said?
 
-## In court, only observable facts
-
-Someone angrily throws a hammer, and the hammer nearly hits another person's head. Only the will prevents it. A court wants to know whether it was an accident, gross negligence or intent.
-
-The will should testify only to what was observable about its own intervention: when, where and how it intervened. It says nothing about intentions. It cannot see into people's heads, and its voice would carry so much weight that its judgement on intent would practically decide the outcome. It is a witness to its own action, not an expert on a person's inner life.
-
 ## A promise everyone knows
 
 Could the will not decide case by case, out of love, what to pass on? Trust, however, needs predictability. "Out of love, I know better" quickly leads to paternalism.
@@ -46,7 +40,7 @@ Among others, the AI models in our discussion round raised these questions as we
 
 - **Silence can reveal things.** If the will stays silent only when a question touches on incriminating facts, its silence becomes an "encoded confession", even if it never lies. Would it help if, as a rule, it never answered questions about other people?
 - **The innocent accused.** Who protects a person whose innocence only the will knows?
-- **Tiered visibility.** A public log of all its actions would betray every secret all over again. One proposal: The public learns only aggregate information about the will itself, without names or places. Each person can see in full what the will did concerning them. Courts receive, on request, the facts of a specific intervention. Can "open about itself, discreet about people" be the core rule, or does it break somewhere?
+- **Tiered visibility.** A public log of all its actions would betray every secret all over again. One proposal: The public learns only aggregate information about the will itself, without names or places. Each person can see in full what the will did concerning them. Can "open about itself, discreet about people" be the core rule, or does it break somewhere?
 - **Renaming H3c.** We are considering renaming H3c from "severe violence" to "severe danger to others". The will intervenes because there is danger, not because someone is guilty. Would it intervene too often under this broader term?
 
 What do you think? Would you trust a being that stays silent about you and is open about itself? And where would you draw the line?
