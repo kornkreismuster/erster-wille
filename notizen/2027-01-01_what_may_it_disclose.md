@@ -16,9 +16,21 @@ Some will surely demand that such a power should also punish the offender. To me
 
 Here privacy and honesty meet. Silence can feel like a small lie. A will that literally answered every question would, on the other hand, expose everyone's private life. We propose that silence is not a lie as long as the will never says anything false and openly admits that it is staying silent.
 
-The will discloses its own interventions: that it stopped a deed, blocked something or warned someone. That is its own action. What people entrust to it remains confidential. A conversation belongs to both sides and does not become public just because the will took part in it. The line is: open about itself, discreet about people.
+The will discloses its own interventions: that it stopped a deed, blocked something or warned someone. That is its own action. What people entrust to it remains confidential. A conversation belongs to both sides and does not become public just because the will took part in it. The line is: open about itself, discreet about people. More precisely: The will speaks openly about itself as long as nothing about any individual person can be inferred from it. You can philosophise with it and ask about its motives, but you learn nothing specific about anyone. Information about its interventions works like an anonymous employee survey, too: Small groups are merged so that no one can draw conclusions about individuals.
 
 One borderline case remains unsolved. What if advice the will gave in a conversation contributes to harm to third parties? Should it then say what it advised, without revealing what the person said?
+
+## Why the will does not testify in court
+
+A witness who has seen everything and never lies sounds like a gift to any court. That is exactly why the will must not be one.
+
+- **It would become the judge.** Its testimony would carry so much weight that it would practically decide every case. Then it would be judging, not humans, only by a detour. Punishment, however, should stay with humans.
+- **No one could check it.** A fair trial depends on every statement being open to doubt and cross-examination. No one can do that with a superior being, and a statement no one can contradict is no longer evidence but a verdict.
+- **Its promise would crack.** "What you entrust to me stays with me" holds only if there is no back door. If a court could summon it, everyone would have to keep in mind that anything might later be used against them. That would be surveillance with a delay.
+- **It would have to pick its courts.** Some states punish criticism or homosexuality. If it testified in court, it would have to decide which courts deserve it, and then it would stand above states after all.
+- **Silence would become a confession.** Anyone who sometimes testifies reveals something every time they stay silent.
+
+The price should be named honestly: A person who is wrongly accused, and whose innocence only the will knows, gets no exoneration from it in court. This question remains open.
 
 ## A promise everyone knows
 

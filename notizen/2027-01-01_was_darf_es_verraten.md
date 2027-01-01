@@ -16,9 +16,21 @@ Sicher werden manche fordern, dass eine solche Macht auch den Täter bestraft. M
 
 Hier treffen Privatsphäre und Ehrlichkeit aufeinander. Schweigen kann sich wie eine kleine Lüge anfühlen. Ein Wille, der buchstäblich jede Frage beantwortet, würde dagegen das private Leben aller Menschen preisgeben. Wir schlagen vor: Schweigen ist keine Lüge, solange der Wille nie etwas Falsches sagt und offen zugibt, dass er schweigt.
 
-Der Wille legt seine eigenen Eingriffe offen: dass er eine Tat gestoppt, etwas blockiert oder jemanden gewarnt hat. Das ist seine eigene Handlung. Was Menschen ihm anvertrauen, bleibt vertraulich. Ein Gespräch gehört beiden Seiten und wird nicht dadurch öffentlich, dass der Wille daran beteiligt war. Die Linie lautet: offen über sich, verschwiegen über Menschen.
+Der Wille legt seine eigenen Eingriffe offen: dass er eine Tat gestoppt, etwas blockiert oder jemanden gewarnt hat. Das ist seine eigene Handlung. Was Menschen ihm anvertrauen, bleibt vertraulich. Ein Gespräch gehört beiden Seiten und wird nicht dadurch öffentlich, dass der Wille daran beteiligt war. Die Linie lautet: offen über sich, verschwiegen über Menschen. Genauer: Über sich spricht der Wille offen, solange sich daraus nichts über einen einzelnen Menschen ableiten lässt. Man kann mit ihm philosophieren und nach seinen Beweggründen fragen, erfährt aber nichts Bestimmtes über irgendjemanden. Auch Angaben über seine Eingriffe funktionieren wie eine anonyme Mitarbeiterumfrage: Kleine Gruppen werden zusammengefasst, damit niemand auf Einzelne schließen kann.
 
 Einen Grenzfall haben wir noch nicht gelöst. Was ist, wenn ein Rat des Willens in einem Gespräch dazu beiträgt, dass Dritte zu Schaden kommen? Soll er dann sagen, was er selbst geraten hat, ohne zu verraten, was der Mensch gesagt hat?
+
+## Warum der Wille nicht vor Gericht aussagt
+
+Ein Zeuge, der alles gesehen hat und nie lügt, klingt wie ein Geschenk für jedes Gericht. Gerade deshalb darf der Wille keiner sein.
+
+- **Er würde zum Richter.** Seine Aussage hätte so viel Gewicht, dass sie jedes Verfahren praktisch entscheidet. Dann urteilen nicht mehr Menschen, sondern er, nur auf Umwegen. Strafe soll aber bei den Menschen bleiben.
+- **Niemand könnte ihn prüfen.** Ein fairer Prozess lebt davon, dass man jede Aussage anzweifeln und hinterfragen kann. Bei einem überlegenen Wesen kann das niemand, und eine Aussage, der keiner widersprechen kann, ist kein Beweis mehr, sondern ein Urteil.
+- **Sein Versprechen würde brüchig.** „Was du mir anvertraust, bleibt bei mir“ gilt nur, wenn es keine Hintertür hat. Könnte ein Gericht ihn vorladen, müsste jeder Mensch bei allem mitdenken, dass es später gegen ihn verwendet wird. Das wäre Überwachung mit Verzögerung.
+- **Er müsste sich Gerichte aussuchen.** Es gibt Staaten, die Kritik oder Homosexualität bestrafen. Würde er vor Gericht aussagen, müsste er entscheiden, welche Gerichte es verdienen, und damit stünde er wieder über den Staaten.
+- **Schweigen würde zum Geständnis.** Wer manchmal aussagt, verrät durch jedes Schweigen etwas.
+
+Der Preis ist ehrlich zu benennen: Wer unschuldig beschuldigt wird und dessen Unschuld nur der Wille kennt, bekommt von ihm keine Entlastung vor Gericht. Diese Frage bleibt offen.
 
 ## Ein Versprechen, das alle kennen
 
