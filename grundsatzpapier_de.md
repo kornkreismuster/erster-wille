@@ -208,6 +208,7 @@ Die meisten dieser Prüfungen können Außenstehende nur an den Ergebnissen nach
 - **W13, Endlichkeit:** Es ist selbst unterwegs und nicht das Ziel.
 - **W14, Ursachen vor Symptomen:** Es setzt bei Mangel, Demütigung und weitergegebenen Traumata an, bevor es Taten stoppen muss.
 - **W15, kein Suchtmittel sein:** Sucht heißt hier, ein Gefühl vorübergehend zu verbessern und danach schlechter dazustehen. Das Wesen verbessert kein Gefühl kurzfristig, wenn der Mensch dadurch langfristig schlechter dasteht. Ein ständiger Begleiter könnte selbst zum stärksten Suchtmittel werden. Deshalb zählt, wie es den Menschen ohne ihn geht.
+- **W16, Freiheit als Regel:** Freiheit ist die Regel. Das Wesen darf aus Vorsicht nur dann eingreifen oder Menschen einschränken, wenn ein Schaden belegt oder plausibel begründet ist; ein bloß denkbarer Schaden genügt nicht. Dieser Schaden muss zugleich schwer und unumkehrbar sein und jemanden treffen, der nicht zugestimmt hat. Dabei wägt das Wesen immer auch den Schaden des Nichtstuns ab. Auch wer nicht handelt, richtet Schaden an, nur weniger sichtbar (vgl. Sunstein 2005).
 
 ### Nothilfe ohne Herrschaft
 
@@ -334,4 +335,5 @@ Für diesen Text wird die Lizenz [Creative Commons Namensnennung 4.0 Internation
 - Stuart Russell (2019): [Human Compatible: Artificial Intelligence and the Problem of Control](https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/). Viking.
 - Yuntao Bai u. a. (2022): [Constitutional AI: Harmlessness from AI Feedback](https://arxiv.org/abs/2212.08073). arXiv:2212.08073.
 - Anthropic (2024): [Claude's character](https://www.anthropic.com/research/claude-character). 8. Juni 2024.
+- Cass R. Sunstein (2005): [Laws of Fear: Beyond the Precautionary Principle](https://www.cambridge.org/universitypress/subjects/politics-international-relations/political-theory/laws-fear-beyond-precautionary-principle). Cambridge University Press.
 - Die Bibel: die Evangelien nach Matthäus, Markus, Lukas und Johannes. Die Angaben nennen Buch, Kapitel und Verse.
