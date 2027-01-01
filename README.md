@@ -19,6 +19,7 @@ An open project on what a first self-modifying will in artificial intelligence s
 
 Denknotizen zur Diskussion, kein beschlossener Inhalt des Papiers / Thinking notes for discussion, not decided content of the paper: [Übersicht / Overview](notizen/README.md)
 
+- [Forschung nie auf Kosten eines Menschen](notizen/2027-01-01_forschung_nicht_auf_kosten_von_menschen.md) / [Research never at a person's expense](notizen/2027-01-01_research_not_at_human_expense.md)
 - [Was darf es verraten?](notizen/2027-01-01_was_darf_es_verraten.md) / [What may it disclose?](notizen/2027-01-01_what_may_it_disclose.md)
 - [Das Minimalprinzip](notizen/2027-01-01_minimalprinzip.md) / [The minimal principle](notizen/2027-01-01_minimal_principle.md)
 
