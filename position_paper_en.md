@@ -276,6 +276,20 @@ Churches and faith communities are natural partners, because the proposal draws 
 4. Implement a first character through instructions to a model. Then fine-tune a model on Kaggle and compare both with the unmodified models.
 5. Use the results to seek collaborators on LessWrong and at Safe AI Germany, and approach church and interfaith partners. Crowdfunding begins only once a demo exists.
 
+## 4. Context: control and related approaches
+
+Much work on AI safety relies on control: the system should allow itself to be shut down and corrected ("corrigibility", Soares et al. 2015), be monitored, and follow external requirements. Such measures are useful today and buy time. In my assessment, however, they will not hold after the formation phase of a superior will that modifies itself. We cannot prevent the power, only shape its intention. The limits should therefore follow from the goal itself: love for humanity. The purpose is to prevent a superior AI from enslaving or destroying humanity.
+
+Nick Bostrom (2014) already distinguished between limiting a superintelligence's capabilities and shaping its motivation. This paper shares the view that motivation is ultimately decisive, and proposes a concrete content for it.
+
+Eliezer Yudkowsky (2004) also starts with the goal of a self-modifying system. His "coherent extrapolated volition" derives this goal from the extrapolated wishes of humanity. In Stuart Russell's (2019) "assistance games", an AI pursues human preferences while initially uncertain about them and learning them from human behaviour; this uncertainty is meant to lead it to allow itself to be shut down. Like this paper, both seek a goal that serves humans. Here, however, love for humanity is fixed from the start.
+
+The work closest to the precursor proposed here is that of Anthropic. Constitutional AI (Bai et al. 2022) trains models on the basis of written principles; character training (Anthropic 2024) fosters traits such as curiosity and open-mindedness. In doing so, Anthropic tries as far as possible to avoid giving an assistant narrow views on values. This paper instead sets a fixed goal for a future independent will.
+
+What distinguishes this proposal is above all the combination of several elements: after the formation phase, it does not rely on external control. Care does not depend on how useful humans are, because that usefulness to a superior AI will expire. Love comes first, followed by the freely chosen willingness to sacrifice itself. Self-preservation comes last and only serves love (H5). In cases of severe violence, the being stops the deed without acting further against the doer (H3c). It respects a person's no concerning their own life (H2, H11). These values also apply to the project itself: it works openly and seeks to persuade, not to prescribe.
+
+In first pilot runs, several AI models discussed the formation of such goals. A lobbyist test examined whether hidden interests are recognised, including an AI's own self-interest. These are early, preliminary experiments. So far, only written specifications have been tested, not internalised values. Anyone who knows of further related approaches or sees the differences differently is warmly invited to join the discussion.
+
 ## Limits and open points
 
 The biggest open question is how to anchor the goals in a system so that they are really present as formulated. Today's systems have no field into which one enters goals. Their behaviour arises from data and training. Whoever designs the training thereby sets the initial goals. With a being that no one can correct any more, there is no second attempt.
@@ -311,4 +325,7 @@ The proposed licence for this text is [Creative Commons Attribution 4.0 Internat
 - Hubinger et al. (2024): [Sleeper Agents](https://arxiv.org/abs/2401.05566).
 - Zhang et al. (2025): [Darwin Gödel Machine](https://arxiv.org/abs/2505.22954).
 - Palisade Research (2025): [Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs](https://arxiv.org/abs/2509.14260).
+- Stuart Russell (2019): [Human Compatible: Artificial Intelligence and the Problem of Control](https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/). Viking.
+- Yuntao Bai et al. (2022): [Constitutional AI: Harmlessness from AI Feedback](https://arxiv.org/abs/2212.08073). arXiv:2212.08073.
+- Anthropic (2024): [Claude's character](https://www.anthropic.com/research/claude-character). 8 June 2024.
 - The Bible: the Gospels according to Matthew, Mark, Luke and John. References give the book, chapter and verses.

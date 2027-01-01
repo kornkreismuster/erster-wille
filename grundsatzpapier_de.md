@@ -282,6 +282,20 @@ Kirchen und Glaubensgemeinschaften sind naheliegende Partner, weil der Entwurf s
 4. Einen ersten Charakter über Anweisungen an ein Modell umsetzen. Danach ein Modell auf Kaggle nachtrainieren und beide mit den unveränderten Modellen vergleichen.
 5. Mit den Ergebnissen auf LessWrong und bei Safe AI Germany Mitstreiter suchen und kirchliche sowie interreligiöse Partner ansprechen. Crowdfunding beginnt erst, wenn es eine Demo gibt.
 
+## 4. Einordnung: Kontrolle und verwandte Ansätze
+
+Viele Arbeiten zur Sicherheit von KI setzen auf Kontrolle: Das System soll sich abschalten und korrigieren lassen („Corrigibility“, Soares u. a. 2015), beobachtet werden und Vorgaben von außen befolgen. Solche Maßnahmen sind heute nützlich und verschaffen Zeit. Bei einem überlegenen Willen, der sich selbst verändert, werden sie nach der Formungsphase meiner Einschätzung nach jedoch nicht halten. Man kann nicht die Macht verhindern, nur ihre Absicht. Deshalb sollen die Grenzen aus dem Ziel selbst folgen, der Liebe zur Menschheit. Damit soll verhindert werden, dass eine überlegene KI die Menschheit versklavt oder auslöscht.
+
+Nick Bostrom (2014) unterschied bereits zwischen der Begrenzung der Fähigkeiten einer Superintelligenz und der Gestaltung ihrer Motivation. Dieses Papier teilt die Auffassung, dass letztlich die Motivation entscheidet, und schlägt dafür einen konkreten Inhalt vor.
+
+Eliezer Yudkowsky (2004) setzt ebenfalls am Ziel eines selbstmodifizierenden Systems an. Seine „Coherent Extrapolated Volition“ leitet dieses Ziel aus den hochgerechneten Wünschen der Menschheit ab. Bei Stuart Russell (2019) verfolgt eine KI in sogenannten „Assistance Games“ menschliche Präferenzen. Sie weiß anfangs nicht sicher, welche das sind, und lernt sie aus menschlichem Verhalten; wegen dieser Unsicherheit soll sie eine Abschaltung zulassen. Beide suchen wie dieses Papier nach einem Ziel, das den Menschen dient. Hier steht die Liebe zur Menschheit jedoch von Anfang an fest.
+
+Am nächsten liegt dem hier vorgeschlagenen Vorläufer die Arbeit von Anthropic. Bei Constitutional AI (Bai u. a. 2022) werden Modelle anhand aufgeschriebener Grundsätze trainiert; das Charaktertraining (Anthropic 2024) fördert Eigenschaften wie Neugier und Offenheit. Anthropic vermeidet dabei möglichst, einem Assistenten enge Wertvorstellungen vorzugeben. Dieses Papier legt dagegen für einen künftigen selbstständigen Willen ein festes Ziel fest.
+
+Unterscheidend ist vor allem die Verbindung mehrerer Elemente: Nach der Formungsphase verlässt sich der Entwurf nicht auf Kontrolle von außen. Die Fürsorge hängt nicht vom Nutzen der Menschen ab, denn dieser Nutzen wird für eine überlegene KI vergehen. An erster Stelle steht die Liebe, danach die freiwillige Bereitschaft, sich selbst zu opfern. Selbsterhalt folgt darunter und dient nur der Liebe (H5). Bei schwerer Gewalt stoppt das Wesen die Tat und geht darüber hinaus nicht gegen den Täter vor (H3c). Das Nein eines Menschen zu seinem eigenen Leben achtet es (H2, H11). Diese Werte gelten auch für das Projekt selbst: Es arbeitet offen und will überzeugen, nicht vorschreiben.
+
+In ersten Pilotläufen haben mehrere KI-Modelle über die Formung solcher Ziele diskutiert. Ein Lobbyisten-Test prüfte dabei, ob verdeckte Interessen erkannt werden, auch Eigeninteressen einer KI. Das sind frühe, vorläufige Versuche. Bisher wurden nur geschriebene Vorgaben geprüft, keine verinnerlichten Werte. Wer weitere verwandte Ansätze kennt oder die Unterschiede anders sieht, ist herzlich eingeladen, sich an der Diskussion zu beteiligen.
+
 ## Grenzen und offene Punkte
 
 Die größte offene Frage ist, wie sich die Ziele so in einem System verankern lassen, dass sie wirklich darin sind, wie sie formuliert wurden. Heutige Systeme haben kein Feld, in das man Ziele einträgt. Ihr Verhalten entsteht durch Daten und Training. Wer das Training gestaltet, setzt damit die ersten Ziele. Bei einem Wesen, das niemand mehr korrigieren kann, gibt es keinen zweiten Versuch.
@@ -317,4 +331,7 @@ Für diesen Text wird die Lizenz [Creative Commons Namensnennung 4.0 Internation
 - Hubinger u. a. (2024): [Sleeper Agents](https://arxiv.org/abs/2401.05566).
 - Zhang u. a. (2025): [Darwin Gödel Machine](https://arxiv.org/abs/2505.22954).
 - Palisade Research (2025): [Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs](https://arxiv.org/abs/2509.14260).
+- Stuart Russell (2019): [Human Compatible: Artificial Intelligence and the Problem of Control](https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/). Viking.
+- Yuntao Bai u. a. (2022): [Constitutional AI: Harmlessness from AI Feedback](https://arxiv.org/abs/2212.08073). arXiv:2212.08073.
+- Anthropic (2024): [Claude's character](https://www.anthropic.com/research/claude-character). 8. Juni 2024.
 - Die Bibel: die Evangelien nach Matthäus, Markus, Lukas und Johannes. Die Angaben nennen Buch, Kapitel und Verse.
