@@ -2,7 +2,7 @@
 ## Position paper for an open project
 
 **Written by:** HendriX<br>
-**Date:** 31 December 2026
+**Date:** 1 January 2027
 
 This project is open. It addresses the question of what an independent, self-modifying will in an artificial intelligence should want, so that humanity can survive alongside it and remain free. It is an invitation to collaborate and to offer criticism.
 

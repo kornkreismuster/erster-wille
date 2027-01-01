@@ -2,7 +2,7 @@
 ## Grundsatzpapier für ein offenes Projekt
 
 **Verfasst von:** HendriX<br>
-**Stand:** 31. Dezember 2026
+**Stand:** 1. Januar 2027
 
 Dieses Projekt ist offen. Es arbeitet an der Frage, was ein selbstständiger, sich selbst verändernder Wille in einer künstlichen Intelligenz wollen sollte, damit die Menschheit neben ihm überlebt und frei bleibt. Es ist eine Einladung zur Mitarbeit und zur Kritik.
 
