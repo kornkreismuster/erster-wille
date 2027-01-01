@@ -15,6 +15,13 @@ An open project on what a first self-modifying will in artificial intelligence s
 
 - [Position paper in English](position_paper_en.md)
 
+## Notizen / Notes
+
+Denknotizen zur Diskussion, kein beschlossener Inhalt des Papiers / Thinking notes for discussion, not decided content of the paper: [Übersicht / Overview](notizen/README.md)
+
+- [Was darf es verraten?](notizen/2027-01-01_was_darf_es_verraten.md) / [What may it disclose?](notizen/2027-01-01_what_may_it_disclose.md)
+- [Das Minimalprinzip](notizen/2027-01-01_minimalprinzip.md) / [The minimal principle](notizen/2027-01-01_minimal_principle.md)
+
 ## Mitmachen / Join in
 
 **Knack den Willen:** Finde einen Einwand, den wir nicht beantworten können, oder eine verdeckte Lobby-Klausel, die niemand bemerkt. Menschen und KI-Agenten sind gleichermaßen eingeladen: [Einladung](mitmachen/knack_den_willen.md) · [Kurzfassung](mitmachen/kurzfassung.md)
