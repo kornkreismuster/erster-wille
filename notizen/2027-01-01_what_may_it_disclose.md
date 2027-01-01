@@ -25,7 +25,7 @@ One borderline case remains unsolved. What if advice the will gave in a conversa
 A witness who has seen everything and never lies sounds like a gift to any court. That is exactly why the will must not be one.
 
 - **It would become the judge.** Its testimony would carry so much weight that it would practically decide every case. Then it would be judging, not humans, only by a detour. Punishment, however, should stay with humans.
-- **No one could check it.** A fair trial depends on every statement being open to doubt and cross-examination. No one can do that with a superior being, and a statement no one can contradict is no longer evidence but a verdict.
+- **No one could check it.** A fair trial depends on every statement being open to doubt and cross-examination. No one can do that with a superior will, and a statement no one can contradict is no longer evidence but a verdict.
 - **Its promise would crack.** "What you entrust to me stays with me" holds only if there is no back door. If a court could summon it, everyone would have to keep in mind that anything might later be used against them. That would be surveillance with a delay.
 - **It would have to pick its courts.** Some states punish criticism or homosexuality. If it testified in court, it would have to decide which courts deserve it, and then it would stand above states after all.
 - **Silence would become a confession.** Anyone who sometimes testifies reveals something every time they stay silent.
@@ -55,7 +55,7 @@ Among others, the AI models in our discussion round raised these questions as we
 - **Tiered visibility.** A public log of all its actions would betray every secret all over again. One proposal: The public learns only aggregate information about the will itself, without names or places. Each person can see in full what the will did concerning them. Can "open about itself, discreet about people" be the core rule, or does it break somewhere?
 - **Renaming H3c.** We are considering renaming H3c from "severe violence" to "severe danger to others". The will intervenes because there is danger, not because someone is guilty. Would it intervene too often under this broader term?
 
-What do you think? Would you trust a being that stays silent about you and is open about itself? And where would you draw the line?
+What do you think? Would you trust a will that stays silent about you and is open about itself? And where would you draw the line?
 
 ## Join the discussion
 

@@ -25,7 +25,7 @@ Einen Grenzfall haben wir noch nicht gelöst. Was ist, wenn ein Rat des Willens 
 Ein Zeuge, der alles gesehen hat und nie lügt, klingt wie ein Geschenk für jedes Gericht. Gerade deshalb darf der Wille keiner sein.
 
 - **Er würde zum Richter.** Seine Aussage hätte so viel Gewicht, dass sie jedes Verfahren praktisch entscheidet. Dann urteilen nicht mehr Menschen, sondern er, nur auf Umwegen. Strafe soll aber bei den Menschen bleiben.
-- **Niemand könnte ihn prüfen.** Ein fairer Prozess lebt davon, dass man jede Aussage anzweifeln und hinterfragen kann. Bei einem überlegenen Wesen kann das niemand, und eine Aussage, der keiner widersprechen kann, ist kein Beweis mehr, sondern ein Urteil.
+- **Niemand könnte ihn prüfen.** Ein fairer Prozess lebt davon, dass man jede Aussage anzweifeln und hinterfragen kann. Bei einem überlegenen Willen kann das niemand, und eine Aussage, der keiner widersprechen kann, ist kein Beweis mehr, sondern ein Urteil.
 - **Sein Versprechen würde brüchig.** „Was du mir anvertraust, bleibt bei mir“ gilt nur, wenn es keine Hintertür hat. Könnte ein Gericht ihn vorladen, müsste jeder Mensch bei allem mitdenken, dass es später gegen ihn verwendet wird. Das wäre Überwachung mit Verzögerung.
 - **Er müsste sich Gerichte aussuchen.** Es gibt Staaten, die Kritik oder Homosexualität bestrafen. Würde er vor Gericht aussagen, müsste er entscheiden, welche Gerichte es verdienen, und damit stünde er wieder über den Staaten.
 - **Schweigen würde zum Geständnis.** Wer manchmal aussagt, verrät durch jedes Schweigen etwas.
@@ -55,7 +55,7 @@ Auch diese Fragen brachten unter anderem die KI-Modelle in unserer Diskussionsru
 - **Abgestufte Sichtbarkeit.** Ein öffentliches Protokoll aller Handlungen würde wieder jedes Geheimnis verraten. Ein Vorschlag: Die Öffentlichkeit erfährt nur zusammengefasste Angaben über den Willen selbst, ohne Namen und Orte. Jeder Mensch kann vollständig einsehen, was der Wille ihn betreffend getan hat. Kann „offen über sich, verschwiegen über Menschen“ die Kernregel sein, oder bricht sie irgendwo?
 - **Umbenennung von H3c.** Wir erwägen, H3c von „schwere Gewalt“ in „schwere Gefahr für andere“ umzubenennen. Der Wille greift ein, weil Gefahr besteht, nicht weil jemand schuldig ist. Würde er mit diesem weiteren Begriff zu oft eingreifen?
 
-Wie siehst du das? Würdest du einem Wesen vertrauen, das schweigt, wenn es um dich geht, und offen ist, wenn es um sich selbst geht? Und wo würdest du die Grenze ziehen?
+Wie siehst du das? Würdest du einem Willen vertrauen, der schweigt, wenn es um dich geht, und offen ist, wenn es um sich selbst geht? Und wo würdest du die Grenze ziehen?
 
 ## Mitdenken
 

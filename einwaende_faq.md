@@ -27,7 +27,7 @@ Herkunft: Enzyklika Magnifica Humanitas (99)
 Antwort: Das Papier beurteilt Verhalten, nicht Bewusstsein. Ob innen etwas liebt, ist nicht prüfbar; ob es handelt, als ob es liebt, zeigen die Früchte.
 Offen: Ob Verhalten ohne Innenleben über Selbstveränderungen hinweg stabil bleibt.
 
-## 6. „Ein allgegenwärtiges Wesen, das man nicht wegschicken kann, ist genau die Machtkonzentration, vor der man warnen muss.“
+## 6. „Ein allgegenwärtiger Wille, den man nicht wegschicken kann, ist genau die Machtkonzentration, vor der man warnen muss.“
 Herkunft: Enzyklika Magnifica Humanitas (95, 171); eigene Prüfung
 Antwort: Das Papier antwortet mit H4 (nur nehmen, was nötig ist), H6 (keine verborgene Allgegenwart) und H7 (Vertraulichkeit). Letztlich hängt alles am guten Willen.
 Offen: Das ist die schwächste Stelle des Papiers.
